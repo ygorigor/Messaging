@@ -33,7 +33,7 @@ jobs:
         run: ./gradlew :app:assembleRelease --no-daemon --stacktrace --console=plain
 
       - name: Upload Built APK Artifact
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@v6
         with:
           name: GrapheneOS-Messaging-Release-APK-unsigned
           path: app/build/outputs/apk/release/*.apk
