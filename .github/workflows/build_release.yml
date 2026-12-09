@@ -1,9 +1,7 @@
 name: Build and Output Release APK
 
 on:
-  push:
-    branches: [ main, master ]
-  workflow_dispatch:
+  workflow_dispatch:   # doar manual: Actions → Run workflow
 
 permissions:
   contents: read
@@ -20,7 +18,7 @@ jobs:
 
     steps:
       - name: Check out sources
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           submodules: true
 
@@ -34,31 +32,9 @@ jobs:
       - name: Assemble release APK
         run: ./gradlew :app:assembleRelease --no-daemon --stacktrace --console=plain
 
-      - name: Align and sign APK
-        env:
-          KEYSTORE_B64: ${{ secrets.KEYSTORE_B64 }}
-          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
-          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
-          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
-        run: |
-          BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
-          echo "$KEYSTORE_B64" | base64 -d > release.jks
-          UNSIGNED=$(ls app/build/outputs/apk/release/*.apk | head -1)
-          "$BT/zipalign" -p -f 4 "$UNSIGNED" aligned.apk
-          mkdir -p signed
-          "$BT/apksigner" sign \
-            --ks release.jks \
-            --ks-pass env:KEYSTORE_PASSWORD \
-            --ks-key-alias "$KEY_ALIAS" \
-            --key-pass env:KEY_PASSWORD \
-            --out signed/GrapheneOS-Messaging-release.apk \
-            aligned.apk
-          "$BT/apksigner" verify signed/GrapheneOS-Messaging-release.apk
-          rm -f release.jks
-
       - name: Upload Built APK Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
-          name: GrapheneOS-Messaging-Release-APK
-          path: signed/*.apk
+          name: GrapheneOS-Messaging-Release-APK-unsigned
+          path: app/build/outputs/apk/release/*.apk
           if-no-files-found: error
