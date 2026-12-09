@@ -26,13 +26,41 @@
     <string name="next" msgid="4496962051601713843">"Înainte"</string>
     <string name="exit" msgid="1905187380359981199">"Ieșiți"</string>
     <string name="settings" msgid="1045695083932447399">"Setări"</string>
+    <string name="sms_warning_title">SMS nu este privat</string>
+    <string name="sms_warning_description">Mesajele text nu sunt criptate. Folosește o aplicație cu criptare end-to-end pentru orice informații confidențiale.</string>
     <string name="required_permissions_promo" msgid="3898014894175251590">"Mesageria necesită permisiuni la SMS, Telefon și Agendă."</string>
     <string name="enable_permission_procedure" msgid="2778471831376319587">"Puteți să schimbați permisiunile din Setări &gt; Aplicații &gt; Mesagerie &gt; Permisiuni."</string>
     <string name="enable_permission_procedure_description" msgid="8672121020793945630">"Puteți să schimbați permisiunile din Setări, Aplicații, Mesagerie, Permisiuni."</string>
-    <string name="contact_list_send_to_text" msgid="3167455944684758290">"Trimiteți la <xliff:g id="DESTINATION">%s</xliff:g>"</string>
-    <string name="mediapicker_gallery_title" msgid="3169528536727885763">"Alegeți o fotografie"</string>
-    <string name="mediapicker_audio_title" msgid="5455016591560739789">"Înregistrați conținut audio"</string>
-    <string name="action_share" msgid="2143483844803153871">"Trimiteți"</string>
+    <string name="contact_list_send_to_text" msgid="3167455944684758290">"Trimite la <xliff:g id="DESTINATION">%s</xliff:g>"</string>
+    <string name="mediapicker_gallery_title" msgid="3169528536727885763">"Alege o fotografie"</string>
+    <string name="conversation_message_select">Selectare</string>
+    <string name="conversation_message_select_message">Selectare mesaj</string>
+    <string name="conversation_message_select_text">Selectare text</string>
+    <string name="conversation_copy_link">Copiază linkul</string>
+    <string name="conversation_copy_phone_number">Copiază numărul de telefon</string>
+    <string name="conversation_copy_email_address">Copiază adresa de e-mail</string>
+    <string name="conversation_copy_address">Copiază adresa</string>
+    <string name="conversation_open_link">Deschide linkul</string>
+    <string name="conversation_call_phone_number">Apelează</string>
+    <string name="conversation_send_email">Trimite un e-mail</string>
+    <string name="conversation_show_address_on_map">Afișează pe hartă</string>
+    <string name="conversation_copy_link_target">Copiază linkul <xliff:g id="link" example="https://example.com">%1$s</xliff:g></string>
+    <string name="conversation_copy_phone_number_target">Copiază numărul de telefon <xliff:g id="phone_number" example="+1 555-0100">%1$s</xliff:g></string>
+    <string name="conversation_copy_email_address_target">Copiază adresa de e-mail <xliff:g id="email_address" example="name@example.com">%1$s</xliff:g></string>
+    <string name="conversation_copy_address_target">Copiază adresa <xliff:g id="address" example="1600 Amphitheatre Parkway">%1$s</xliff:g></string>
+    <string name="conversation_attachment_open">Deschide</string>
+    <string name="mediapicker_audio_title" msgid="5455016591560739789">"Înregistrează conținut audio"</string>
+    <string name="mediapicker_contact_title">Alege o persoană de contact</string>
+    <string name="conversation_media_picker_allow_camera">Permite accesul la cameră</string>
+    <string name="conversation_media_picker_add_more_content_description">Adaugă o altă fotografie sau un alt videoclip</string>
+    <string name="conversation_media_picker_camera_permission_message">Este necesar accesul la cameră pentru a realiza fotografii și videoclipuri aici.</string>
+    <string name="conversation_media_picker_caption_hint">Scrie o legendă</string>
+    <string name="conversation_media_picker_close_content_description">Închide fereastra de selectare a fișierelor media</string>
+    <string name="conversation_media_picker_photo_mode">Foto</string>
+    <string name="conversation_media_picker_remove_attachment_content_description">Elimină atașamentul</string>
+    <string name="conversation_media_picker_cycle_flash_mode_content_description">Schimbă modul blițului</string>
+    <string name="conversation_media_picker_video_mode">Video</string>
+    <string name="action_share" msgid="2143483844803153871">"Trimite"</string>
     <string name="posted_just_now" msgid="6632467048088811568">"Adineauri"</string>
     <string name="posted_now" msgid="867560789350406701">"Acum"</string>
     <plurals name="num_minutes_ago" formatted="false" msgid="4085627474543076735">
@@ -71,6 +99,8 @@
     <string name="message_status_download" msgid="6527275493954932656">"Atingeți pentru a descărca"</string>
     <string name="message_status_downloading" msgid="7159807805159805428">"Se descarcă..."</string>
     <string name="message_status_download_error" msgid="6957738686287397519">"Mesajul a expirat sau nu este disponibil"</string>
+    <string name="message_title_download_secondary_user">Serviciul MMS nu este disponibil pentru acest utilizator</string>
+    <string name="message_status_download_secondary_user">Descarcă-l de la Proprietar</string>
     <string name="mms_info" msgid="3402311750134118165">"dimensiune: <xliff:g id="MESSAGESIZE">%1$s</xliff:g>, expirare: <xliff:g id="MESSAGEEXPIRE">%2$s</xliff:g>"</string>
     <string name="unknown_sender" msgid="504272434917395677">"Expeditor necunoscut"</string>
     <string name="delivered_status_content_description" msgid="3433965196058436991">"Livrat"</string>
@@ -119,6 +149,11 @@
     <string name="notification_vcard" msgid="7658061674440552878">"Carte de vizită"</string>
     <string name="notification_download_mms" msgid="6206807985355359528">"Descărcați"</string>
     <string name="notification_reply_prompt" msgid="1836023392294480241">"Răspundeți"</string>
+    <string name="notification_retry_prompt">Încearcă din nou</string>
+    <plurals name="notification_more_conversations">
+        <item quantity="one"><xliff:g id="count">Încă %d</xliff:g> conversație cu mesaje noi</item>
+        <item quantity="other"><xliff:g id="count">Încă %d</xliff:g> conversații cu mesaje noi</item>
+    </plurals>
     <plurals name="wearable_participant_count" formatted="false" msgid="3037889420270036143">
       <item quantity="few"><xliff:g id="COUNT_1">%d</xliff:g> participanți</item>
       <item quantity="other"><xliff:g id="COUNT_1">%d</xliff:g> de participanți</item>
@@ -196,6 +231,7 @@
     <string name="auto_retrieve_mms_pref_summary" msgid="2253902455786205335">"Preia automat mesajele MMS"</string>
     <string name="auto_retrieve_mms_when_roaming_pref_title" msgid="2918775628609759349">"Preluare automată în roaming"</string>
     <string name="auto_retrieve_mms_when_roaming_pref_summary" msgid="7347177867673486983">"Preia automat mesajele MMS în roaming"</string>
+    <string name="auto_retrieve_mms_secondary_user_summary">Doar Proprietarul poate descărca mesaje MMS</string>
     <string name="group_mms_pref_title" msgid="6553612309209383106">"Mesagerie de grup"</string>
     <string name="sms_disabled_pref_title" msgid="6352764741524717132">"Aplicație SMS prestabilită"</string>
     <!-- no translation found for default_sms_app (3907546126124760465) -->
@@ -203,6 +239,8 @@
     <string name="mms_phone_number_pref_title" msgid="5445275222817760638">"Numărul dvs. de telefon"</string>
     <string name="unknown_phone_number_pref_display_value" msgid="5191326096424554297">"Necunoscut"</string>
     <string name="send_sound_pref_title" msgid="6284747469983942370">"Sunete pentru mesaje trimise"</string>
+    <string name="in_conversation_sound_pref_title">Sunete pentru mesajele din cadrul conversațiilor</string>
+    <string name="in_conversation_sound_pref_summary">Redă un sunet discret atunci când primești un mesaj în conversația pe care o vizualizezi. Conversațiile cu sunetul oprit sau amânate rămân silențioase.</string>
     <string name="dump_sms_pref_title" msgid="4057657151746557281">"Copiați mesajele SMS"</string>
     <string name="dump_sms_pref_summary" msgid="3694039770323225329">"Copiați datele brute din mesajele SMS primite în fișierul de stocare externă"</string>
     <string name="dump_mms_pref_title" msgid="6699074152055891680">"Copiați mesajele MMS"</string>
@@ -222,18 +260,29 @@
     <string name="sim_slot_identifier" msgid="5934005977415016295">"SIM <xliff:g id="SIM_SLOT_NUMBER">%s</xliff:g>"</string>
     <string name="fail_to_load_attachment" msgid="412233184776827353">"Nu se poate încărca atașamentul. Încercați din nou."</string>
     <string name="cant_send_message_without_active_subscription" msgid="7130532514190813716">"Rețeaua nu este gata. Încercați din nou."</string>
-    <string name="start_new_conversation" msgid="3924471215595992758">"Începeți o conversație nouă"</string>
+    <string name="cant_send_group_mms_without_self_phone_number">Mesajele de grup necesită numărul tău de telefon. Adaugă-l în Setări.</string>
+    <string name="conversation_add_people">Adaugă persoană</string>
+    <string name="conversation_new_group">Grup nou</string>
+    <string name="start_new_conversation" msgid="3924471215595992758">"Începe o conversație nouă"</string>
     <string name="action_people_and_options" msgid="2748020184252106661">"Persoane și opțiuni"</string>
     <string name="action_debug_options" msgid="2440658410677323714">"Remediați erorile"</string>
     <string name="people_and_options_activity_title" msgid="5443749025829291736">"Persoane și opțiuni"</string>
     <string name="participant_list_title" msgid="8624855187574757110">"Persoane participante la conversație"</string>
-    <string name="action_call" msgid="6596167921517350362">"Efectuați un apel"</string>
-    <string name="compose_message_view_hint_text" msgid="5214836453231753054">"Trimiteți mesajul"</string>
+    <string name="action_call" msgid="6596167921517350362">"Efectuiază un apel"</string>
+    <string name="action_more_options">Mai multe opțiuni</string>
+    <string name="action_contact_info">Informații contact</string>
+    <string name="action_send_message">Trimite mesaj</string>
+    <string name="compose_message_view_hint_text" msgid="5214836453231753054">"Trimite mesajul"</string>
+    <string name="conversation_cannot_reply">Nu poți răspunde la acest mesaj</string>
+    <string name="conversation_audio_recording_slide_to_cancel">Glisează pentru a anula</string>
     <string name="menu_license" msgid="1157954180701135202">"Licențe open source"</string>
     <string name="notifications_enabled_conversation_pref_title" msgid="1492686092760478206">"Notificări"</string>
     <string name="mms_attachment_limit_reached" msgid="8303890455085643301">"S-a atins limita pentru atașamente"</string>
     <string name="add_contact_confirmation_dialog_title" msgid="1898307408816625598">"Adăugați în Agendă?"</string>
     <string name="add_contact_confirmation" msgid="1479380805406328264">"Adăugați o persoană"</string>
+    <string name="subject_dialog_title">Subiect</string>
+    <string name="conversation_show_subject_field">Afișează câmpul Subiect</string>
+    <string name="conversation_switch_sims">Schimbă cartelele SIM</string>
     <string name="compose_message_view_subject_hint_text" msgid="6076616675845705660">"Subiect"</string>
     <string name="notification_subject" msgid="5229975483160300625">"<xliff:g id="SUBJECT_LABEL">%1$s</xliff:g><xliff:g id="MESSAGETEXT">%2$s</xliff:g>"</string>
     <string name="loading_vcard" msgid="3961520941271265083">"Se încarcă cartea de vizită"</string>
@@ -260,7 +309,24 @@
     <string name="conversation_list_item_view_draft_message" msgid="3592923997082845035">"Mesaj nefinalizat"</string>
     <string name="conversation_list_empty_text" msgid="7505706551294769667">"Când începeți o nouă conversație, o veți vedea aici"</string>
     <string name="archived_conversation_list_empty_text" msgid="6109126963298874571">"Conversațiile arhivate apar aici"</string>
+    <string name="conversation_detail_no_selection_text">Nu a fost selectată nicio conversație</string>
     <string name="conversation_list_first_sync_text" msgid="3749751291444609993">"Conversațiile sunt în curs de încărcare..."</string>
+    <string name="conversation_list_start_chat">Pornește conversația</string>
+    <string name="conversation_list_scroll_to_top">Derulează până sus</string>
+    <string name="conversation_list_status_unread">Necitite</string>
+    <string name="conversation_list_status_pinned">Fixate</string>
+    <string name="conversation_list_status_notifications_off">Notificări dezactivate</string>
+    <string name="conversation_list_status_snoozed">Amânate</string>
+    <string name="conversation_list_status_work_profile">Profil de serviciu</string>
+    <string name="conversation_list_status_archived">Archivate</string>
+    <string name="conversation_list_search">Căutare</string>
+    <string name="conversation_list_search_hint">Căutare</string>
+    <string name="conversation_list_search_close">Închide căutarea</string>
+    <string name="conversation_list_search_clear">Șterge căutarea</string>
+    <string name="conversation_list_search_conversations_header">Conversații</string>
+    <string name="conversation_list_search_no_results">Nu s-au găsit rezultate</string>
+    <string name="conversation_list_show_conversation_actions">Afișează acțiunile din conversație pentru <xliff:g id="conversation">%1$s</xliff:g></string>
+    <string name="conversation_list_toggle_selection">Comută selecția pentru <xliff:g id="contact">%1$s</xliff:g></string>
     <string name="conversation_list_snippet_picture" msgid="5326960910088541826">"Imagine"</string>
     <string name="conversation_list_snippet_audio_clip" msgid="7894183429890407387">"Clip audio"</string>
     <string name="conversation_list_snippet_video" msgid="7101059507173671233">"Videoclip"</string>
@@ -268,9 +334,31 @@
     <string name="mms_text" msgid="1528791558806015806">"MMS"</string>
     <string name="snack_bar_undo" msgid="4523395751563700308">"Anulați"</string>
     <string name="contact_list_empty_text" msgid="1036353827229041942">"Introduceți numele unei persoane de contact sau un număr de telefon pentru a începe un nou mesaj"</string>
+    <string name="recipient_picker_no_results_text">Nu s-au găsit contacte</string>
     <string name="action_block" msgid="9032076625645190136">"Blocați"</string>
     <string name="block_contact_title" msgid="6968382557194643329">"Blocați <xliff:g id="DESTINATION">%s</xliff:g>"</string>
     <string name="unblock_contact_title" msgid="4719854710980066596">"Deblocați-l(o) pe <xliff:g id="DESTINATION">%s</xliff:g>"</string>
+    <string name="conversation_blocked_banner_title">Blocat</string>
+    <string name="conversation_blocked_banner_message">Deblochează pentru a primi mesaje de la acest expeditor</string>
+    <string name="conversation_blocked_banner_action">Deblochează</string>
+    <string name="conversation_satellite_notice_text_and_multimedia">Conectat la satelit. Trimiterea mesajelor poate dura mai mult.</string>
+    <string name="conversation_satellite_notice_text_only">Conectat la satelit. Se pot trimite doar mesaje text, iar livrarea acestora poate dura mai mult.</string>
+    <string name="conversation_satellite_notice_messaging_unavailable">Conectat la satelit. Operatorul dvs. nu acceptă trimiterea de mesaje prin această conexiune.</string>
+    <plurals name="snooze_chat_dialog_title">
+        <item quantity="one">Amânare conversație</item>
+        <item quantity="other">Amânare conversații</item>
+    </plurals>
+    <plurals name="snooze_chat_dialog_message">
+        <item quantity="one">Nu vei primi notificări din această conversație pe durata perioadei selectate.</item>
+        <item quantity="other">Nu vei primi notificări din aceste conversații pe durata perioadei selectate.</item>
+    </plurals>
+    <string name="snooze_chat_dialog_confirm">Amânare</string>
+    <string name="snooze_chat_option_one_hour">1 oră</string>
+    <string name="snooze_chat_option_eight_hours">8 ore</string>
+    <string name="snooze_chat_option_twenty_four_hours">24 de ore</string>
+    <string name="snooze_chat_option_always">Întotdeauna</string>
+    <string name="snooze_chat_setting_title">Amânare conversație</string>
+    <string name="unsnooze_chat_setting_title">Anulare amânare conversației</string>
     <string name="block_confirmation_title" msgid="8288283455512985682">"Blocați <xliff:g id="DESTINATION">%s</xliff:g>?"</string>
     <string name="block_confirmation_message" msgid="185429978461824228">"Veți primi, în continuare, mesaje de la acest număr, dar nu veți mai primi notificări. Această conversație va fi arhivată."</string>
     <string name="blocked_contacts_title" msgid="7709164518967312281">"Persoane din Agendă blocate"</string>
@@ -311,6 +399,18 @@
     <string name="general_settings" msgid="5409336577057897710">"Generale"</string>
     <string name="advanced_settings" msgid="5870459931510000742">"Avansate"</string>
     <string name="general_settings_activity_title" msgid="3012187932521771578">"Setări generale"</string>
+    <string name="privacy_settings_activity_title">Confidențialitate</string>
+    <string name="youtube_link_previews_pref_title">Previzualizare link YouTube</string>
+    <string name="youtube_link_previews_pref_summary">Afișează miniaturi video pentru linkurile YouTube din conversații. Activarea acestei opțiuni preia miniaturile de pe YouTube și poate afecta confidențialitatea</string>
+    <string name="link_opening_pref_title">Linkuri în mesaje</string>
+    <string name="link_opening_ask">Întreabă înainte de a deschide</string>
+    <string name="link_opening_ask_summary">Afișează destinația unui link și întreabă înainte de a-l deschide</string>
+    <string name="link_opening_open">Deschide la atingere</string>
+    <string name="link_opening_open_summary">Deschide linkurile imediat ce le atingi cu degetul</string>
+    <string name="link_opening_off">Nu deschide</string>
+    <string name="link_opening_off_summary">Afișează linkurile ca text simplu. Apasă și ține apăsat pe un link pentru a-l copia</string>
+    <string name="conversation_open_link_title">Deschizi linkul?</string>
+    <string name="conversation_open_link_confirm">Deschide</string>
     <string name="advanced_settings_activity_title" msgid="7397017836928206201">"Setări avansate"</string>
     <string name="sim_specific_settings" msgid="948779178668552448">"Cartela SIM „<xliff:g id="SIM_NAME">%s</xliff:g>”"</string>
     <string name="disable_group_mms" msgid="1016285369211000297">"Trimiteți mesaje SMS individuale către toți destinatarii. Numai dvs. veți primi răspunsurile."</string>
@@ -318,8 +418,14 @@
     <string name="secondary_user_new_message_title" msgid="201938947573987596">"Mesaj nou"</string>
     <string name="secondary_user_new_message_ticker" msgid="2386669280323553032">"Mesaj nou."</string>
     <string name="sim_selector_button_content_description" msgid="2407660715957787727">"Selector de SIM"</string>
-    <string name="audio_record_view_content_description" msgid="29401157183728655">"Atingeți lung pentru a înregistra conținutul audio"</string>
-    <string name="widget_new_conversation_content_description" msgid="4214201569175733579">"Începeți o conversație nouă"</string>
+     <string name="sim_selector_item_title">Trimite cu</string>
+    <string name="sim_selector_sheet_title">Trimite de la</string>
+    <string name="sim_selector_item_selected">Selectat</string>
+    <string name="debug_emulated_sim_display_name">Depanare SIM <xliff:g id="sim_slot_number">%s</xliff:g></string>
+    <string name="conversation_message_sim_annotation">prin <xliff:g id="sim_name" example="SIM 2">%1$s</xliff:g></string>
+    <string name="conversation_send_sim_annotation">Trimite prin <xliff:g id="sim_name" example="SIM 2">%1$s</xliff:g></string>
+    <string name="audio_record_view_content_description" msgid="29401157183728655">"Atinge lung pentru a înregistra conținutul audio"</string>
+    <string name="widget_new_conversation_content_description" msgid="4214201569175733579">"Începe o conversație nouă"</string>
     <string name="widget_title_content_description" msgid="5802836840910466231">"Mesagerie"</string>
     <string name="widget_conversation_name" msgid="3900606239571892871">"Mesagerie"</string>
     <string name="widget_conversation_list_content_description" msgid="4137121313374868821">"Lista de conversații"</string>
