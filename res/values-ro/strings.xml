@@ -434,6 +434,10 @@
     <string name="view_more_conversations" msgid="2430542054023217740">"Vedeți mai multe conversații"</string>
     <string name="view_more_messages" msgid="6463224009407336178">"Vedeți mai multe mesaje"</string>
     <string name="conversation_deleted" msgid="6088388615460305424">"Conversație ștearsă"</string>
+    <plurals name="failed_to_delete_conversations">
+        <item quantity="one">Nu s-a putut șterge o conversație</item>
+        <item quantity="other">Nu s-au putut șterge %d conversații</item>
+    </plurals>
     <string name="tap_to_configure" msgid="7591682335533041774">"Conversația a fost ștearsă. Atingeți pentru a afișa altă conversație din Mesagerie"</string>
     <string name="update_destination_blocked" msgid="4577227174205233981">"Blocat"</string>
     <string name="update_destination_unblocked" msgid="5369499874676600478">"Deblocat"</string>
@@ -443,4 +447,8 @@
     <string name="video_attachment_limit_exceeded_when_sending" msgid="8545536951461996462">"Puteți trimite doar un videoclip per mesaj. Eliminați videoclipurile suplimentare și încercați din nou."</string>
     <string name="attachment_limit_reached_send_anyway" msgid="2348790618093735551">"Trimiteți oricum"</string>
     <string name="conversation_creation_failure" msgid="8597624563218724441">"Conversația nu a putut fi începută"</string>
+    <string name="incoming_messages_channel">Mesaje primite</string>
+    <string name="alerts_channel">Alerte</string>
+    <string name="mark_as_read">Marchază ca citit</string>
+    <string name="mark_as_unread">Marchază ca necitit</string>
 </resources>
